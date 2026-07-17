@@ -9,6 +9,11 @@
 
 ---
 
+* https://github.com/ericrenone/Tsiolkovsky-Banach-Duality-Rockets
+* https://github.com/ericrenone/THE-DEBT-WAS-ALWAYS-THE-ARITHMETIC
+
+---
+
 ## EXECUTIVE SUMMARY: The Duality Solves the COMMIT GAP
 
 Two mathematically independent boundary theorems, separated for 123 years without acknowledgment of their duality, have converged in 2026 on a single architectural requirement:
